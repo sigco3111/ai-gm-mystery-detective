@@ -1,0 +1,462 @@
+{
+  "game_id": "haberton-1923",
+  "schema_version": 1,
+  "turn": 0,
+  "created_at": "2026-06-15T00:00:00Z",
+  "event_log": [],
+  "entities": [
+    {
+      "id": "faction_haverton_household",
+      "type": "faction",
+      "name": "하버튼 가솔 (Haverton Household)",
+      "attributes": {
+        "government": "household",
+        "ruler_id": "character_lady_evangeline_haverton",
+        "stats": {
+          "economy": 50,
+          "military": 10,
+          "stability": 60,
+          "legitimacy": 75
+        },
+        "resources": {
+          "gold": 2000,
+          "food": 800,
+          "iron": 50
+        },
+        "modifiers": [
+          "grieving-household",
+          "snowbound",
+          "sealed-room-crime-scene"
+        ],
+        "diplomatic_relations": {
+          "faction_greymoor_police": 30,
+          "faction_daily_sentinel": -20,
+          "faction_victoria_club": 50,
+          "faction_crown_attorney": 40,
+          "faction_red_orchid_society": 0,
+          "faction_riverfront_union": 0
+        }
+      }
+    },
+    {
+      "id": "faction_greymoor_police",
+      "type": "faction",
+      "name": "그레이무어 경찰서 (Greymoor Constabulary)",
+      "attributes": {
+        "government": "police",
+        "ruler_id": "character_inspector_arthur_finch",
+        "stats": {
+          "economy": 35,
+          "military": 25,
+          "stability": 70,
+          "legitimacy": 65
+        },
+        "resources": {
+          "gold": 300,
+          "food": 200,
+          "iron": 30
+        },
+        "modifiers": [
+          "small-town-police",
+          "snowbound",
+          "out-of-depth"
+        ],
+        "diplomatic_relations": {
+          "faction_haverton_household": 30,
+          "faction_crown_attorney": 60,
+          "faction_daily_sentinel": 10,
+          "faction_victoria_club": 0,
+          "faction_red_orchid_society": -50,
+          "faction_riverfront_union": 10
+        }
+      }
+    },
+    {
+      "id": "faction_crown_attorney",
+      "type": "faction",
+      "name": "검찰청 (Crown Attorney's Office)",
+      "attributes": {
+        "government": "judicial",
+        "ruler_id": null,
+        "stats": {
+          "economy": 60,
+          "military": 20,
+          "stability": 80,
+          "legitimacy": 85
+        },
+        "resources": {
+          "gold": 1500,
+          "food": 500,
+          "iron": 20
+        },
+        "modifiers": [
+          "legal-authority",
+          "pressured",
+          "seeking-conviction"
+        ],
+        "diplomatic_relations": {
+          "faction_greymoor_police": 60,
+          "faction_haverton_household": 40,
+          "faction_daily_sentinel": 0,
+          "faction_victoria_club": 20,
+          "faction_red_orchid_society": -40,
+          "faction_riverfront_union": 0
+        }
+      }
+    },
+    {
+      "id": "faction_daily_sentinel",
+      "type": "faction",
+      "name": "데일리 센티넬 신문사 (The Daily Sentinel)",
+      "attributes": {
+        "government": "press",
+        "ruler_id": null,
+        "stats": {
+          "economy": 45,
+          "military": 5,
+          "stability": 50,
+          "legitimacy": 40
+        },
+        "resources": {
+          "gold": 800,
+          "food": 100,
+          "iron": 10
+        },
+        "modifiers": [
+          "hungry-for-the-story",
+          "24-hour-deadline",
+          "london-based"
+        ],
+        "diplomatic_relations": {
+          "faction_haverton_household": -20,
+          "faction_greymoor_police": 10,
+          "faction_crown_attorney": 0,
+          "faction_victoria_club": 10,
+          "faction_red_orchid_society": 0,
+          "faction_riverfront_union": 0
+        }
+      }
+    },
+    {
+      "id": "faction_victoria_club",
+      "type": "faction",
+      "name": "빅토리아 클럽 (The Victoria Club)",
+      "attributes": {
+        "government": "private_club",
+        "ruler_id": null,
+        "stats": {
+          "economy": 80,
+          "military": 5,
+          "stability": 75,
+          "legitimacy": 60
+        },
+        "resources": {
+          "gold": 5000,
+          "food": 500,
+          "iron": 0
+        },
+        "modifiers": [
+          "social-elite",
+          "old-boys-network",
+          "covers-for-its-own"
+        ],
+        "diplomatic_relations": {
+          "faction_haverton_household": 50,
+          "faction_greymoor_police": 0,
+          "faction_crown_attorney": 20,
+          "faction_daily_sentinel": 10,
+          "faction_red_orchid_society": -10,
+          "faction_riverfront_union": -30
+        }
+      }
+    },
+    {
+      "id": "faction_red_orchid_society",
+      "type": "faction",
+      "name": "붉은 난초 결사 (The Red Orchid Society)",
+      "attributes": {
+        "government": "secret_society",
+        "ruler_id": null,
+        "stats": {
+          "economy": 60,
+          "military": 30,
+          "stability": 50,
+          "legitimacy": 20
+        },
+        "resources": {
+          "gold": 3000,
+          "food": 200,
+          "iron": 50
+        },
+        "modifiers": [
+          "antagonist",
+          "ritualistic",
+          "old-money-tainted",
+          "secret-membership"
+        ],
+        "diplomatic_relations": {
+          "faction_haverton_household": 0,
+          "faction_greymoor_police": -50,
+          "faction_crown_attorney": -40,
+          "faction_daily_sentinel": 0,
+          "faction_victoria_club": -10,
+          "faction_riverfront_union": 0
+        }
+      }
+    },
+    {
+      "id": "faction_riverfront_union",
+      "type": "faction",
+      "name": "강변 노동조합 (Riverfront Workers' Union)",
+      "attributes": {
+        "government": "union",
+        "ruler_id": null,
+        "stats": {
+          "economy": 25,
+          "military": 15,
+          "stability": 50,
+          "legitimacy": 55
+        },
+        "resources": {
+          "gold": 200,
+          "food": 600,
+          "iron": 30
+        },
+        "modifiers": [
+          "working-class",
+          "suspicious-of-elite",
+          "potential-witnesses"
+        ],
+        "diplomatic_relations": {
+          "faction_haverton_household": 0,
+          "faction_greymoor_police": 10,
+          "faction_crown_attorney": 0,
+          "faction_daily_sentinel": 0,
+          "faction_victoria_club": -30,
+          "faction_red_orchid_society": 0
+        }
+      }
+    },
+    {
+      "id": "character_detective_marcus_aldridge",
+      "type": "character",
+      "name": "탐정 마커스 올드리지 (Detective Marcus Aldridge)",
+      "attributes": {
+        "age": 42,
+        "traits": [
+          "ex-scotland-yard",
+          "methodical",
+          "haunted-by-prior-case",
+          "fair-but-weary"
+        ],
+        "location_id": "province_haverton_manor",
+        "loyalty": 85,
+        "modifiers": [
+          "player-character",
+          "called-in-for-the-case"
+        ]
+      }
+    },
+    {
+      "id": "character_lady_evangeline_haverton",
+      "type": "character",
+      "name": "레이디 에반젤린 하버튼 (Lady Evangeline Haverton)",
+      "attributes": {
+        "age": 38,
+        "traits": [
+          "recently-widowed",
+          "composed",
+          "lies-by-omission",
+          "mourning"
+        ],
+        "location_id": "province_haverton_manor",
+        "loyalty": 70,
+        "modifiers": [
+          "household-mistress",
+          "motive-unclear"
+        ]
+      }
+    },
+    {
+      "id": "character_inspector_arthur_finch",
+      "type": "character",
+      "name": "순감 아서 핀치 (Inspector Arthur Finch)",
+      "attributes": {
+        "age": 50,
+        "traits": [
+          "by-the-book",
+          "out-of-depth",
+          "town-proud",
+          "slow-but-honest"
+        ],
+        "location_id": "province_constabulary_office",
+        "loyalty": 90,
+        "modifiers": [
+          "local-authority",
+          "suspicious-of-london-detective"
+        ]
+      }
+    },
+    {
+      "id": "character_mr_henry_blackwood",
+      "type": "character",
+      "name": "헨리 블랙우드 변호사 (Mr. Henry Blackwood)",
+      "attributes": {
+        "age": 55,
+        "traits": [
+          "solicitor",
+          "knows-all-secrets",
+          "old-family-friend",
+          "calculating"
+        ],
+        "location_id": "province_haverton_manor",
+        "loyalty": 60,
+        "modifiers": [
+          "legal-retainer",
+          "speaks-for-the-family"
+        ]
+      }
+    },
+    {
+      "id": "character_the_butler_james",
+      "type": "character",
+      "name": "집사 제임스 (The Butler James)",
+      "attributes": {
+        "age": 60,
+        "traits": [
+          "thirty-years-service",
+          "witnessed-everything",
+          "loyal-to-the-family",
+          "soft-spoken"
+        ],
+        "location_id": "province_haverton_manor",
+        "loyalty": 85,
+        "modifiers": [
+          "head-of-servants",
+          "last-to-see-victim-alive"
+        ]
+      }
+    },
+    {
+      "id": "province_haverton_manor",
+      "type": "province",
+      "name": "하버튼 저택 (Haberton Manor)",
+      "attributes": {
+        "population": 11,
+        "controller_id": "faction_haverton_household",
+        "terrain": "manor",
+        "resource_yields": {
+          "gold": 0,
+          "food": 0,
+          "iron": 0
+        },
+        "modifiers": [
+          "crime-scene",
+          "snowbound",
+          "isolated",
+          "11-people-trapped"
+        ]
+      }
+    },
+    {
+      "id": "province_greymoor_village",
+      "type": "province",
+      "name": "그레이무어 마을 (Greymoor Village)",
+      "attributes": {
+        "population": 2400,
+        "controller_id": "faction_greymoor_police",
+        "terrain": "village",
+        "resource_yields": {
+          "gold": 50,
+          "food": 400,
+          "iron": 20
+        },
+        "modifiers": [
+          "snowbound",
+          "village",
+          "inaccessible-by-road"
+        ]
+      }
+    },
+    {
+      "id": "province_riverfront_district",
+      "type": "province",
+      "name": "강변 지구 (Riverfront District)",
+      "attributes": {
+        "population": 850,
+        "controller_id": "faction_riverfront_union",
+        "terrain": "working-class-district",
+        "resource_yields": {
+          "gold": 30,
+          "food": 300,
+          "iron": 50
+        },
+        "modifiers": [
+          "working-class",
+          "potential-witnesses",
+          "river-transport"
+        ]
+      }
+    },
+    {
+      "id": "province_victoria_club",
+      "type": "province",
+      "name": "빅토리아 클럽 (The Victoria Club)",
+      "attributes": {
+        "population": null,
+        "controller_id": "faction_victoria_club",
+        "terrain": "private-club",
+        "resource_yields": {
+          "gold": 0,
+          "food": 0,
+          "iron": 0
+        },
+        "modifiers": [
+          "social-elite",
+          "london-based",
+          "covers-for-members"
+        ]
+      }
+    },
+    {
+      "id": "province_old_chapel_ruins",
+      "type": "province",
+      "name": "낡은 예배당 폐허 (Old Chapel Ruins)",
+      "attributes": {
+        "population": 0,
+        "controller_id": "faction_red_orchid_society",
+        "terrain": "ruins",
+        "resource_yields": {
+          "gold": 0,
+          "food": 0,
+          "iron": 0
+        },
+        "modifiers": [
+          "ritualistic-meeting-place",
+          "red-orchid-stronghold",
+          "outside-greymoor"
+        ]
+      }
+    },
+    {
+      "id": "province_constabulary_office",
+      "type": "province",
+      "name": "경찰서 (Greymoor Constabulary)",
+      "attributes": {
+        "population": 12,
+        "controller_id": "faction_greymoor_police",
+        "terrain": "police-station",
+        "resource_yields": {
+          "gold": 0,
+          "food": 0,
+          "iron": 10
+        },
+        "modifiers": [
+          "local-authority",
+          "snowbound",
+          "investigations-hub"
+        ]
+      }
+    }
+  ]
+}
